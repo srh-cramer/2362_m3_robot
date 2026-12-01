@@ -13,7 +13,27 @@ public class Robot {
         this.height = height;
         this.color = color;
         this.batteryPower = 100;
+        this.buildYear = 2026;
     }
+
+    // Zweiter Konstruktor (Überladung):
+    public Robot(String name, int height, String color, int buildYear){
+        this.setName(name);
+        this.height = height;
+        this.color = color;
+        this.batteryPower = 100;
+        this.buildYear = buildYear;
+    }
+
+    // Dritter Konstruktor:
+    public Robot(String name, int height, String color, int buildYear, int batteryPower){
+        this.setName(name);
+        this.height = height;
+        this.color = color;
+        this.batteryPower = batteryPower;
+        this.buildYear = buildYear;
+    }
+
 
     public String getInfo(){
         return "Robot " + this.name
@@ -46,6 +66,7 @@ public class Robot {
     }
 
     public void setName(String name){
+        // Validierung
         if (name != null && !name.isEmpty()){
             this.name = name;
         }
@@ -56,6 +77,7 @@ public class Robot {
     }
 
     public void setHeight(int height) {
+        // Validierung
         if (height > 0){
             this.height = height;
         }
@@ -75,5 +97,13 @@ public class Robot {
 
     public void setBatteryPower(int batteryPower) {
         this.batteryPower = batteryPower;
+    }
+
+    public String greet(){
+        return "Good day Sir/Madam! I'm " + this.name + "!";
+    }
+
+    public String greet(String name){
+        return "Good day " + name + "! I'm " + this.name + "!";
     }
 }
