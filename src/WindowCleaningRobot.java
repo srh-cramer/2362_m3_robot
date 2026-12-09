@@ -7,5 +7,12 @@ public class WindowCleaningRobot extends Robot {
         this.waterPower = waterPower;
     }
 
+    @Override
+    public void clean() {
+        // Platzhalter: Konsolenausgabe statt tatsächlicher Implementierung
+        IO.println(this.getName() + " startet Fensterreinigung mit "
+                + this.waterPower + " PSI Wasserdruck.");
+    }
+
 
 }

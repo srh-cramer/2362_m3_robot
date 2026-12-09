@@ -106,4 +106,9 @@ public class Robot {
     public String greet(String name){
         return "Good day " + name + "! I'm " + this.name + "!";
     }
+
+    public void clean() {
+        // Platzhalter: Konsolenausgabe statt tatsächlicher Implementierung
+        IO.println(this.getName() + " startet allgemeine Reinigung.");
+    }
 }

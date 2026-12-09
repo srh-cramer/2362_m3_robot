@@ -16,13 +16,16 @@ public class VacuumRobot extends Robot {
         this.suctionPower = suctionPower;
     }
 
+    @Override
     public String getInfo(){
         return super.getInfo() + ", suction power: " + this.getSuctionPower();
     }
 
+    @Override
     public void clean() {
         // Platzhalter: Konsolenausgabe statt tatsächlicher Implementierung
         IO.println(this.getName() + " startet Bodenreinigung mit "
                 + this.suctionPower + " Watt Saugleistung.");
     }
+
 }
